@@ -1,0 +1,1 @@
+This class generates HTML table from records retrieved by SQL query. You can specify a title for report, the table can applay css classes, in addition, arbitary columns can be summarized at the footer of the table. You can specify whether you want the table to have index column or not, if yes, the table will have a row number column as first column.
